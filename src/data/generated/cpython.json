@@ -1,7 +1,7 @@
 {
-  "commits": 981,
+  "commits": 982,
   "contributorRank": 27,
-  "fetchedAt": "2026-11-26T15:11:48.403Z",
+  "fetchedAt": "2026-11-29T14:13:19.856Z",
   "firstMergedPR": {
     "createdAt": "2017-08-28T18:43:54Z",
     "mergedAt": "2017-09-07T20:53:13Z",
@@ -9,7 +9,7 @@
     "title": "bpo-31294: Fix ZeroMQSocketListener and ZeroMQSocketHandler examples",
     "url": "https://github.com/python/cpython/pull/3229"
   },
-  "mergedPRs": 1177,
+  "mergedPRs": 1179,
   "mergedPRsByYear": [
     {
       "count": 14,
@@ -48,7 +48,7 @@
       "year": "2025"
     },
     {
-      "count": 145,
+      "count": 147,
       "year": "2026"
     }
   ]
