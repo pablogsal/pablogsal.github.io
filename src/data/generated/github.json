@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T16:52:43.820Z",
+  "fetchedAt": "2026-12-01T23:49:54.475Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
     "followers": 1213,
@@ -14,7 +14,7 @@
       "homepage": "https://bloomberg.github.io/memray/",
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
-      "pushedAt": "2026-11-30T00:31:22Z",
+      "pushedAt": "2026-12-01T21:59:13Z",
       "stars": 15432
     },
     "bloomberg/pystack": {
@@ -24,7 +24,7 @@
       "htmlUrl": "https://github.com/bloomberg/pystack",
       "language": "C++",
       "pushedAt": "2026-10-14T21:14:44Z",
-      "stars": 1232
+      "stars": 1233
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
@@ -32,7 +32,7 @@
       "homepage": "https://pytest-memray.readthedocs.io/en/latest/",
       "htmlUrl": "https://github.com/bloomberg/pytest-memray",
       "language": "Python",
-      "pushedAt": "2026-11-17T22:34:48Z",
+      "pushedAt": "2026-12-01T01:42:17Z",
       "stars": 428
     },
     "pablogsal/IPcam_tracker": {
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-11-29T14:13:21Z",
+      "pushedAt": "2026-11-30T16:53:10Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
