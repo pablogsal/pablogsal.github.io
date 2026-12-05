@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-04T05:56:00.250Z",
+  "fetchedAt": "2026-12-05T14:19:45.857Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
-    "followers": 1213,
+    "followers": 1214,
     "htmlUrl": "https://github.com/pablogsal",
     "login": "pablogsal",
     "publicRepos": 103
@@ -10,12 +10,12 @@
   "repos": {
     "bloomberg/memray": {
       "description": "Memray is a memory profiler for Python",
-      "forks": 495,
+      "forks": 497,
       "homepage": "https://bloomberg.github.io/memray/",
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
-      "pushedAt": "2026-12-03T22:20:30Z",
-      "stars": 15435
+      "pushedAt": "2026-12-04T14:59:24Z",
+      "stars": 15434
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
@@ -24,7 +24,7 @@
       "htmlUrl": "https://github.com/bloomberg/pystack",
       "language": "C++",
       "pushedAt": "2026-10-14T21:14:44Z",
-      "stars": 1233
+      "stars": 1234
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
@@ -78,7 +78,7 @@
       "htmlUrl": "https://github.com/pablogsal/black-pycharm",
       "language": "Java",
       "pushedAt": "2020-01-20T18:28:02Z",
-      "stars": 32
+      "stars": 33
     },
     "pablogsal/buildbot_reporter": {
       "description": "Tool to produce buildbot failure reports from buildbot build urls.",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-03T04:59:24Z",
+      "pushedAt": "2026-12-04T05:56:23Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
