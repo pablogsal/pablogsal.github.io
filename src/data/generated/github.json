@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-07T16:57:10.104Z",
+  "fetchedAt": "2026-12-08T16:40:46.566Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
-    "followers": 1216,
+    "followers": 1217,
     "htmlUrl": "https://github.com/pablogsal",
     "login": "pablogsal",
     "publicRepos": 103
@@ -14,17 +14,17 @@
       "homepage": "https://bloomberg.github.io/memray/",
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
-      "pushedAt": "2026-12-04T14:59:24Z",
-      "stars": 15444
+      "pushedAt": "2026-12-08T00:27:59Z",
+      "stars": 15450
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
-      "forks": 75,
+      "forks": 76,
       "homepage": "https://bloomberg.github.io/pystack",
       "htmlUrl": "https://github.com/bloomberg/pystack",
       "language": "C++",
       "pushedAt": "2026-10-14T21:14:44Z",
-      "stars": 1234
+      "stars": 1235
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-06T14:23:17Z",
+      "pushedAt": "2026-12-07T16:57:36Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
@@ -298,7 +298,7 @@
     },
     "pablogsal/python-horror-show": {
       "description": "Strange and odd python snippets explained",
-      "forks": 18,
+      "forks": 17,
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/python-horror-show",
       "language": null,
