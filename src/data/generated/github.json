@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T20:42:18.204Z",
+  "fetchedAt": "2026-12-13T19:54:09.627Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
     "followers": 1217,
@@ -10,7 +10,7 @@
   "repos": {
     "bloomberg/memray": {
       "description": "Memray is a memory profiler for Python",
-      "forks": 501,
+      "forks": 500,
       "homepage": "https://bloomberg.github.io/memray/",
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
@@ -24,7 +24,7 @@
       "htmlUrl": "https://github.com/bloomberg/pystack",
       "language": "C++",
       "pushedAt": "2026-10-14T21:14:44Z",
-      "stars": 1235
+      "stars": 1236
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-11T21:56:40Z",
+      "pushedAt": "2026-12-12T20:42:44Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
