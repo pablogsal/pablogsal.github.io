@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T22:33:00.334Z",
+  "fetchedAt": "2026-12-16T01:07:45.719Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
     "followers": 1217,
@@ -15,7 +15,7 @@
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
       "pushedAt": "2026-12-10T00:21:49Z",
-      "stars": 15461
+      "stars": 15462
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-13T19:54:35Z",
+      "pushedAt": "2026-12-14T22:33:23Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
