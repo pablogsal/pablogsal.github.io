@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:47:50.842Z",
+  "fetchedAt": "2026-12-21T12:56:31.714Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
     "followers": 1221,
@@ -15,7 +15,7 @@
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
       "pushedAt": "2026-12-18T20:23:44Z",
-      "stars": 15465
+      "stars": 15466
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
@@ -24,7 +24,7 @@
       "htmlUrl": "https://github.com/bloomberg/pystack",
       "language": "C++",
       "pushedAt": "2026-10-14T21:14:44Z",
-      "stars": 1237
+      "stars": 1238
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-19T10:45:03Z",
+      "pushedAt": "2026-12-20T10:48:15Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
@@ -365,7 +365,7 @@
       "homepage": "https://pablogsal.com/stackpulse/",
       "htmlUrl": "https://github.com/pablogsal/stackpulse",
       "language": "Rust",
-      "pushedAt": "2026-12-14T11:24:19Z",
+      "pushedAt": "2026-12-21T11:24:02Z",
       "stars": 6
     },
     "pablogsal/symbol_renamer": {
@@ -424,7 +424,7 @@
     },
     "we-like-parsers/pegen": {
       "description": "PEG parser generator for Python",
-      "forks": 44,
+      "forks": 43,
       "homepage": "https://we-like-parsers.github.io/pegen/",
       "htmlUrl": "https://github.com/we-like-parsers/pegen",
       "language": "Python",
