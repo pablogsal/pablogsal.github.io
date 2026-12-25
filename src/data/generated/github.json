@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:25:05.603Z",
+  "fetchedAt": "2026-12-25T12:10:38.775Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
     "followers": 1226,
@@ -10,12 +10,12 @@
   "repos": {
     "bloomberg/memray": {
       "description": "Memray is a memory profiler for Python",
-      "forks": 508,
+      "forks": 507,
       "homepage": "https://bloomberg.github.io/memray/",
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
-      "pushedAt": "2026-12-23T22:00:34Z",
-      "stars": 15467
+      "pushedAt": "2026-12-24T17:51:07Z",
+      "stars": 15466
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
@@ -176,7 +176,7 @@
       "homepage": "https://pablogsal.com/gsym-rs/",
       "htmlUrl": "https://github.com/pablogsal/gsym-rs",
       "language": "Rust",
-      "pushedAt": "2026-11-18T14:57:40Z",
+      "pushedAt": "2026-12-25T00:16:20Z",
       "stars": 2
     },
     "pablogsal/guitar-fretboard-trainer": {
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-23T12:17:27Z",
+      "pushedAt": "2026-12-24T12:25:29Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
@@ -303,7 +303,7 @@
       "htmlUrl": "https://github.com/pablogsal/python-horror-show",
       "language": null,
       "pushedAt": "2022-09-30T07:56:49Z",
-      "stars": 371
+      "stars": 372
     },
     "pablogsal/python3.13": {
       "description": null,
