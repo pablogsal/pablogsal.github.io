@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-25T12:10:38.775Z",
+  "fetchedAt": "2026-12-26T11:39:28.990Z",
   "profile": {
     "bio": "@python steering council, core developer, and @psf fellow. I hate symbols but I love linkers.",
-    "followers": 1226,
+    "followers": 1225,
     "htmlUrl": "https://github.com/pablogsal",
     "login": "pablogsal",
     "publicRepos": 103
@@ -15,7 +15,7 @@
       "htmlUrl": "https://github.com/bloomberg/memray",
       "language": "Python",
       "pushedAt": "2026-12-24T17:51:07Z",
-      "stars": 15466
+      "stars": 15470
     },
     "bloomberg/pystack": {
       "description": "🔍 🐍 Like pstack but for Python!",
@@ -28,7 +28,7 @@
     },
     "bloomberg/pytest-memray": {
       "description": "pytest plugin for easy integration of memray memory profiler",
-      "forks": 43,
+      "forks": 42,
       "homepage": "https://pytest-memray.readthedocs.io/en/latest/",
       "htmlUrl": "https://github.com/bloomberg/pytest-memray",
       "language": "Python",
@@ -257,7 +257,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/pablogsal.github.io",
       "language": "TypeScript",
-      "pushedAt": "2026-12-24T12:25:29Z",
+      "pushedAt": "2026-12-25T12:11:02Z",
       "stars": 2
     },
     "pablogsal/pensieve-vscode": {
@@ -365,7 +365,7 @@
       "homepage": "https://pablogsal.com/stackpulse/",
       "htmlUrl": "https://github.com/pablogsal/stackpulse",
       "language": "Rust",
-      "pushedAt": "2026-12-21T11:24:02Z",
+      "pushedAt": "2026-12-26T04:27:18Z",
       "stars": 6
     },
     "pablogsal/symbol_renamer": {
@@ -410,7 +410,7 @@
       "homepage": null,
       "htmlUrl": "https://github.com/pablogsal/wholesym",
       "language": "Rust",
-      "pushedAt": "2026-11-17T14:41:58Z",
+      "pushedAt": "2026-12-26T02:22:27Z",
       "stars": 0
     },
     "python/memory.python.org": {
